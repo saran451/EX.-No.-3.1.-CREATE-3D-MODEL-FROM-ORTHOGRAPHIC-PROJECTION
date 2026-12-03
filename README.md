@@ -1,5 +1,5 @@
 # EX. No.3.1. CREATE 3D MODEL FROM ORTHOGRAPHIC PROJECTION
-## DATE:
+## DATE:01/10/2026
 
 ## AIM:
 To create a 3D model from given orthographic projection.
@@ -11,36 +11,44 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198551199-8d9b7f6c-6ea7-4d59-8e8c-173f2b5e088f.png)
+Step1:
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+1) Open Autodesk Fusion 360 and create a design
+2) Select the Top Plane
+3) Draw a rectangle measuring 52 x 40mm
+4) Draw the central fork with width of 18mm and depth of 11mm
+5) Finish the sketch and use Extrude to the height 32mm
 
-![image](https://user-images.githubusercontent.com/113594316/198551220-c7aa6694-4427-48e2-9d91-cd7e9615d651.png)
+<img width="662" height="470" alt="Screenshot 2026-12-03 221003" src="https://github.com/user-attachments/assets/7b507ddf-1208-4a9b-8990-79d6aa052ef9" />
 
-5.	Use inspect feature to measure the dimensions of sketch.
+Step2:
 
-![image](https://user-images.githubusercontent.com/113594316/198551270-45875855-43a7-4471-af35-bd10cd9dd153.png)
+1) Select the two front vertical edge and apply fillet with radius 16mm
+2) Select the rounded front face and create a sketch
+3) Draw a 16mm diameter circle at the center of rounded face
+4) Use Extrude-> Cut -> All to create the fork pin hole
+5) Select the rear flat face and create a sketch
+6) Finish the sketch and use Extrude with a distance 32mm
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+<img width="716" height="417" alt="Screenshot 2026-12-03 221047" src="https://github.com/user-attachments/assets/5ded1faa-5691-41dd-becf-fe3332031060" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551309-8d7ac6c8-6740-479f-8186-195c89823fda.png)
+<img width="920" height="537" alt="Screenshot 2026-12-03 221121" src="https://github.com/user-attachments/assets/da5be306-e8c3-4d16-8ced-7d4e833f6c2c" />
 
-7.	Use extrude option to convert 3D model from sketch
 
-![image](https://user-images.githubusercontent.com/113594316/198551340-fe1f3b48-df79-44ef-a4ae-ff1cd22503ea.png)
+Step3:
+1) Select Inspect->Section Analysis and choose a horizontal plane
+2) Finally, covert into 3d image
 
-8.	After finishing the model convert to drawing sheet per  ISO standard.
+##output:
 
-![image](https://user-images.githubusercontent.com/113594316/198551370-54509915-ec69-4862-9c17-156d61a83b11.png)
 
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198551872-276f8b80-bea8-4d4a-b2e8-bfdcd1e9d3cc.png)
+<img width="936" height="622" alt="Screenshot 2026-12-03 220921" src="https://github.com/user-attachments/assets/7787da69-a468-4362-9501-f8542161b96f" />
 
-## OUTPUT:
+
+
+<img width="976" height="647" alt="Screenshot 2026-12-03 222455" src="https://github.com/user-attachments/assets/2fd2c43b-e97a-4d19-9be6-3b8badb19aa3" />
+
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
